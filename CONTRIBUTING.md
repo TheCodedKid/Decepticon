@@ -24,6 +24,9 @@ We use a vouch system. This exists because AI makes it trivial to generate plaus
 - Node.js 22+ (for CLI client)
 - [uv](https://docs.astral.sh/uv/) (Python package manager)
 
+With Nix, `nix develop` provides pinned Python, uv, Node.js, Go and Rust
+toolchains instead. See [Developing with Nix](docs/development/nix.md).
+
 ### Development Setup
 
 ```bash

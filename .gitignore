@@ -135,3 +135,9 @@ benchmark/results/XBEN-*-24/run-loop*.log
 
 # Internal design docs (specs/plans) — local only, not part of OSS distribution
 docs/superpowers/
+
+# Nix / direnv
+.direnv/
+.envrc
+/result
+/result-*
